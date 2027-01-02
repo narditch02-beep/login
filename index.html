@@ -419,11 +419,13 @@
             background: linear-gradient(135deg, var(--primary-a), var(--primary-b));
             color: #fff;
             box-shadow: 0 12px 28px -10px rgba(99, 102, 241, 0.7);
-            transition: transform 0.5s var(--spring);
+            transition: transform 0.5s var(--spring), box-shadow 0.35s var(--ease-out);
         }
 
-        .card:hover .emblem {
+        .card:hover .emblem,
+        .card:focus-within .emblem {
             transform: scale(1.06) rotate(-4deg);
+            box-shadow: 0 16px 34px -8px rgba(99, 102, 241, 0.85);
         }
 
         .emblem svg {
